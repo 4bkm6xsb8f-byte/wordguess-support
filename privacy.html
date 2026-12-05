@@ -7,13 +7,13 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/wordguess-support/favicon-32.png">
 <link rel="icon" type="image/png" sizes="96x96" href="/wordguess-support/favicon.png">
 <link rel="apple-touch-icon" href="/wordguess-support/apple-touch-icon.png">
-<meta name="description" content="Privacy policy for WordGuess, the daily word puzzle for iPhone and iPad from FH Development Studio. The app collects no data: no accounts, no ads, no tracking.">
+<meta name="description" content="Privacy policy for WordGuess, the daily word puzzle for iPhone and iPad from FH Development Studio. How WordGuess handles data: no ads, no tracking, no accounts of ours; optional messages between friends are stored so they can be delivered.">
 <link rel="canonical" href="https://4bkm6xsb8f-byte.github.io/wordguess-support/privacy.html">
 <meta name="apple-itunes-app" content="app-id=6810256865">
 <meta name="theme-color" content="#1D2D3D">
 <meta property="og:site_name" content="WordGuess">
 <meta property="og:title" content="WordGuess — Privacy Policy">
-<meta property="og:description" content="WordGuess collects no data: no accounts, no ads, no tracking.">
+<meta property="og:description" content="How WordGuess handles data: no ads, no tracking, no accounts of ours; optional messages between friends are stored so they can be delivered.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://4bkm6xsb8f-byte.github.io/wordguess-support/privacy.html">
 <meta property="og:image" content="https://4bkm6xsb8f-byte.github.io/wordguess-support/og.png">
@@ -75,12 +75,13 @@
 </header>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="effective">Effective date: November 27, 2026</p>
+  <p class="effective">Effective date: December 5, 2026</p>
 
-  <p>FH Development Studio ("we," "us") built WordGuess as a word game with no accounts and no servers of our own. This policy is short because the app does very little with data. It also covers this website, which hosts the support pages, the browser version of the daily puzzle, and the pages that challenge links open.</p>
+  <p>FH Development Studio ("we," "us") built WordGuess as a word game with no accounts of our own. The game itself sends us nothing. Two optional features, added in version 1.6, do store information where we can read it: messages you exchange with friends, and reports you file about a message. This policy explains both. It also covers this website, which hosts the support pages, the browser version of the daily puzzle, and the pages that challenge links open.</p>
 
   <h2>What we collect</h2>
-  <p><strong>Nothing.</strong> WordGuess has no user accounts, includes no analytics, advertising, or tracking SDKs, and sends nothing to FH Development Studio. We operate no servers for this app, so there is nothing for us to receive.</p>
+  <p><strong>If you only play the game: nothing.</strong> WordGuess has no user accounts of ours, includes no analytics, advertising, or tracking SDKs, and playing sends nothing to FH Development Studio.</p>
+  <p><strong>If you use Messages</strong>, we store what is needed to deliver your messages and to act on reports. See "Messages" below.</p>
 
   <h2>What's stored on your device</h2>
   <p>Your game history and statistics (when you played, which puzzle it was, the word, your guesses, whether you won, how many tries it took, and whether Hard Mode was on) are stored on your device using Apple's SwiftData framework. Your preferences (Hard Mode, reminders, theme, background style, and the mode you last played) and your daily-puzzle progress are stored on your device too; a background photo you choose stays on the device it was chosen on. The app also remembers that you have seen the introduction and whether it has already offered reminders; both are kept with your preferences. The Home Screen and Lock Screen widgets and the iMessage app read a small snapshot of today's puzzle and your streak from a container shared with them on the same device.</p>
@@ -93,11 +94,23 @@
     <li>Is never sent to any server run by us or by any third party</li>
     <li>Is handled by Apple under Apple's own iCloud privacy practices, not ours</li>
   </ul>
+  <p>This section is about your game history and preferences. Messages are different: see Messages below.</p>
   <p>If you're not signed in to iCloud, or iCloud is unavailable for the app, everything stays on the device and the game works exactly the same — sync is the only thing you lose.</p>
   <p>Deleting the app removes the copy on that device. Removing the data held in your iCloud account is done through Apple's own iCloud settings, since it's your account, not ours.</p>
 
   <h2>Game Center</h2>
-  <p>Leaderboards and achievements are optional and use your own Game Center account. Scores and achievements you post are held by Apple under Apple's own privacy terms. If you're not signed in to Game Center, you can play the whole game without posting anything. When you are signed in, the app also reads your own streak and win numbers back from Game Center and keeps a copy on the device, so a streak carries on after a reinstall or on a new device; it reads no one else's scores.</p>
+  <p>Leaderboards and achievements are optional and use your own Game Center account. Scores and achievements you post are held by Apple under Apple's own privacy terms. If you're not signed in to Game Center, you can play the whole game without posting anything. When you are signed in, the app also reads your own streak and win numbers back from Game Center and keeps a copy on the device, so a streak carries on after a reinstall or on a new device; it reads no one else's scores. If you use Messages, the app also reads your Game Center friends list, your player ID and your display name, as described under Messages.</p>
+
+  <h2>Messages</h2>
+  <p>Messages is optional. It lets you exchange text messages with people who are already your Game Center friends. Before the first use the app shows the chat rules and asks you to agree to them, and asks for permission to read your Game Center friends list.</p>
+  <p>When you send a message we store, in a database we operate in Apple's iCloud (CloudKit): the text of the message, when it was sent, your Game Center player ID and display name, and your friend's Game Center player ID. Apple also records which iCloud account created the record. When you report a message we store a copy of that message, the reason you chose, and the player IDs of you and the sender.</p>
+  <p>Messages are not end-to-end encrypted. They can be read by you, by the friend you sent them to, and by FH Development Studio. We read messages to act on reports and to keep the service free of abuse; we do not use them for advertising, do not sell or share them, and do not use them to track you.</p>
+  <p>Your friends list is read on your device to show who you can message. We do not store it. Which players you have blocked is kept on your device only.</p>
+  <p>We can remove messages and can turn off messaging for a player who breaks the chat rules; a list of the player IDs we have turned messaging off for is stored in the same database and is readable by the app on every device, so that it can enforce the decision.</p>
+  <p>Messages are kept until we remove them. To have your messages or reports deleted, write to the address under Contact from the Apple Account you play with, or tell us your Game Center name, and we will delete them.</p>
+
+  <h2>Notes from the studio</h2>
+  <p>Now and then the app shows a short note from us when it opens. To do that it downloads the current notes from our iCloud database. This is a read: it does not tell us who you are, and which notes you have seen is recorded only on your device.</p>
 
   <h2>Reminders</h2>
   <p>Daily reminders are off until you turn them on. They are local notifications scheduled on your device at the time you choose; no push service or server is involved.</p>
@@ -118,13 +131,13 @@
   <p>A challenge link opened in a browser shows the sender's result from the link itself. Nothing about the person opening it is recorded.</p>
 
   <h2>Third parties</h2>
-  <p>The WordGuess app uses no third-party SDKs, analytics services, or advertising networks of any kind. The only outside services involved in the app are Apple's iCloud and, if you use it, Game Center, both acting on your account. The website involves GitHub, which hosts it, and Google Fonts, as described above.</p>
+  <p>The WordGuess app uses no third-party SDKs, analytics services, or advertising networks of any kind. The only outside services involved in the app are Apple's iCloud and, if you use it, Game Center. Your game history and preferences use your own private iCloud storage. Messages, reports and our notes use a database that we operate on Apple's iCloud servers; Apple hosts it for us and does not use its contents for its own purposes. The website involves GitHub, which hosts it, and Google Fonts, as described above.</p>
 
   <h2>Children's privacy</h2>
-  <p>WordGuess does not collect personal information from anyone, including children under 13, for the same reason stated above: neither the app nor this website collects data from anyone.</p>
+  <p>Playing WordGuess collects no personal information from anyone, including children under 13. Messages is not intended for children under 13. It works only with a Game Center account and only between Game Center friends, and Apple's parental controls (Screen Time → Content &amp; Privacy Restrictions → Game Center) let a parent turn off friends and messaging for a child's account. If you believe a child under 13 has sent messages through the app, write to us and we will delete them.</p>
 
   <h2>Changes to this policy</h2>
-  <p>If this ever changes, this page will be updated and the effective date above will change accordingly. The November 27, 2026 update says the app reads your own Game Center numbers back; this is new in version 1.5.10. The November 26, 2026 update names the last-played mode and those two reminders among the preferences; the app already worked this way. The November 23, 2026 update adds the section on contacts and photos and lists the date and the puzzle among what a game record holds; the app already worked this way. The November 18, 2026 update adds the sections on challenge links and this website, which already worked this way; nothing about how data is handled changed. The November 17, 2026 update described Game Center, reminders, the widget and iMessage app, and the syncing of preferences, which the app already had. The October 15, 2026 update described the iCloud sync.</p>
+  <p>If this ever changes, this page will be updated and the effective date above will change accordingly. The December 5, 2026 update adds Messages and Notes from the studio, new in version 1.6, and for the first time describes data that we store. The November 27, 2026 update says the app reads your own Game Center numbers back; this is new in version 1.5.10. The November 26, 2026 update names the last-played mode and those two reminders among the preferences; the app already worked this way. The November 23, 2026 update adds the section on contacts and photos and lists the date and the puzzle among what a game record holds; the app already worked this way. The November 18, 2026 update adds the sections on challenge links and this website, which already worked this way; nothing about how data is handled changed. The November 17, 2026 update described Game Center, reminders, the widget and iMessage app, and the syncing of preferences, which the app already had. The October 15, 2026 update described the iCloud sync.</p>
 
   <h2>Contact</h2>
   <p>Questions about this policy: <a href="mailto:support@fhdevelopmentstudio.com">support@fhdevelopmentstudio.com</a></p>
