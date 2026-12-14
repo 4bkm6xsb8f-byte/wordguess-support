@@ -4,31 +4,31 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!--
-    WordGuess — today's hints. Static text for readers and search engines;
+    LetterNook — today's hints. Static text for readers and search engines;
     the script fills in today's puzzle number and date and computes each
     hint from /wordguess-support/words.js with the same answer rule as the
     puzzle page (d/index.html). Nothing about the answer is written to the
     DOM until its own control is pressed. No external requests, no storage.
   -->
-  <title>Today's WordGuess hints and answer — daily word puzzle clues</title>
+  <title>Today's LetterNook hints and answer — daily word puzzle clues</title>
   <link rel="icon" type="image/png" sizes="32x32" href="/wordguess-support/favicon-32.png">
   <link rel="icon" type="image/png" sizes="96x96" href="/wordguess-support/favicon.png">
   <link rel="apple-touch-icon" href="/wordguess-support/apple-touch-icon.png">
-  <meta name="description" content="Stuck on today's WordGuess daily word puzzle? Reveal spoiler-free hints one at a time: vowel count, repeated letters, first letter, last letter, then the answer if you need it.">
+  <meta name="description" content="Stuck on today's LetterNook daily word puzzle? Reveal spoiler-free hints one at a time: vowel count, repeated letters, first letter, last letter, then the answer if you need it.">
   <meta name="apple-itunes-app" content="app-id=6810256865">
   <link rel="canonical" href="https://4bkm6xsb8f-byte.github.io/wordguess-support/hints/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600&display=swap">
-  <meta property="og:site_name" content="WordGuess">
-  <meta property="og:title" content="Today's WordGuess hints">
+  <meta property="og:site_name" content="LetterNook">
+  <meta property="og:title" content="Today's LetterNook hints">
   <meta property="og:description" content="Spoiler-free hints for today's five-letter daily word puzzle, revealed one tap at a time, with the answer behind a final button.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://4bkm6xsb8f-byte.github.io/wordguess-support/hints/">
   <meta property="og:image" content="https://4bkm6xsb8f-byte.github.io/wordguess-support/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="WordGuess: guess the five-letter word in six tries.">
+  <meta property="og:image:alt" content="LetterNook: guess the five-letter word in six tries.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://4bkm6xsb8f-byte.github.io/wordguess-support/og.png">
   <meta name="theme-color" content="#1D2D3D">
@@ -159,14 +159,14 @@
 </head>
 <body>
   <header>
-    <a class="wordmark" href="/wordguess-support/d/" aria-label="WordGuess: play today's puzzle">
+    <a class="wordmark" href="/wordguess-support/d/" aria-label="LetterNook: play today's puzzle">
       <span class="c" aria-hidden="true">W</span><span class="p" aria-hidden="true">O</span><span class="a" aria-hidden="true">R</span><span class="e" aria-hidden="true">D</span><span class="e" aria-hidden="true">S</span>
     </a>
   </header>
 
   <main>
-    <p class="eyebrow">WordGuess · Daily puzzle</p>
-    <h1>Today's WordGuess hints</h1>
+    <p class="eyebrow">LetterNook · Daily puzzle</p>
+    <h1>Today's LetterNook hints</h1>
     <p class="lede">
       Stuck on today's daily word puzzle? Open the hints below one at a time.
       Each one stays hidden until you tap it, so you can take just as much help
@@ -220,9 +220,9 @@
     </noscript>
     <p id="unavailable" hidden>The hints could not be loaded. Reload the page, or <a href="/wordguess-support/d/">play today's puzzle</a>.</p>
 
-    <h2>How WordGuess works</h2>
+    <h2>How LetterNook works</h2>
     <p>
-      WordGuess is a free daily word puzzle: guess the
+      LetterNook is a free daily word puzzle: guess the
       hidden five-letter word in six tries. After each guess every tile is
       marked. A check mark means the letter is in the right spot, a triangle
       means the letter is in the word but in a different spot, and a dash
@@ -245,7 +245,7 @@
     </p>
     <p>
       Finished already? Look back through the
-      <a href="/wordguess-support/archive/">past WordGuess puzzles and answers</a>,
+      <a href="/wordguess-support/archive/">past LetterNook puzzles and answers</a>,
       or get the free iPhone and iPad app for day streaks, unlimited extra
       rounds, widgets and Game Center leaderboards.
     </p>
@@ -257,7 +257,7 @@
   </main>
 
   <footer>
-    <nav aria-label="WordGuess">
+    <nav aria-label="LetterNook">
       <a href="/wordguess-support/d/">Play today's puzzle</a>
       <a href="/wordguess-support/archive/">Past puzzles</a>
       <a href="/wordguess-support/">Support</a>
@@ -361,7 +361,7 @@
         var current = WGEngine.puzzleNumber(now);
         if (current === number) return;
         number = current;
-        heading.textContent = "Hints for WordGuess #" + number;
+        heading.textContent = "Hints for LetterNook #" + number;
         var date = now.toLocaleDateString(undefined, { weekday: "long", year: "numeric", month: "long", day: "numeric" });
         todayLine.textContent = "Daily puzzle #" + number + " · " + date;
         hintButtons.forEach(function (button) { close(button); });
@@ -386,7 +386,7 @@
         if (answerButton.getAttribute("aria-expanded") === "true") { close(answerButton, "Reveal answer"); return; }
         var answer = WGEngine.dailyAnswer(number, window.WG_ANSWERS);
         if (!answer) return;
-        answerOut.textContent = "The answer to WordGuess #" + number + " is ";
+        answerOut.textContent = "The answer to LetterNook #" + number + " is ";
         var strong = document.createElement("strong");
         strong.textContent = answer;
         answerOut.appendChild(strong);

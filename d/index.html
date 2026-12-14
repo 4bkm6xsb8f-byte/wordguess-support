@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!--
-    WordGuess — puzzle-link landing page, with a playable daily board.
+    LetterNook — puzzle-link landing page, with a playable daily board.
 
     GitHub Pages serves this file for every path under the site that has
     no file of its own, with the URL left intact in the address bar. That is
@@ -31,21 +31,21 @@
     The same file is published as d/index.html so a bare /d/ URL renders
     too. Colors are the brand tokens from Views/Theme.swift.
   -->
-  <title>WordGuess — Play today's daily word puzzle free</title>
+  <title>LetterNook — Play today's daily word puzzle free</title>
   <link rel="icon" type="image/png" sizes="32x32" href="/wordguess-support/favicon-32.png">
   <link rel="icon" type="image/png" sizes="96x96" href="/wordguess-support/favicon.png">
   <link rel="apple-touch-icon" href="/wordguess-support/apple-touch-icon.png">
-  <meta name="description" content="Play today's WordGuess daily word puzzle free in your browser: guess the five-letter word in six tries. Get the iPhone and iPad app for streaks, unlimited play, widgets and Game Center.">
+  <meta name="description" content="Play today's LetterNook daily word puzzle free in your browser: guess the five-letter word in six tries. Get the iPhone and iPad app for streaks, unlimited play, widgets and Game Center.">
   <meta name="apple-itunes-app" content="app-id=6810256865">
   <link rel="canonical" href="https://4bkm6xsb8f-byte.github.io/wordguess-support/d/">
-  <meta property="og:site_name" content="WordGuess">
-  <meta property="og:title" content="A friend challenged you in WordGuess">
+  <meta property="og:site_name" content="LetterNook">
+  <meta property="og:title" content="A friend challenged you in LetterNook">
   <meta property="og:description" content="Guess the five-letter word in six tries. Play the exact same puzzle right in your browser, free.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://4bkm6xsb8f-byte.github.io/wordguess-support/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="WordGuess: guess the five-letter word in six tries.">
+  <meta property="og:image:alt" content="LetterNook: guess the five-letter word in six tries.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://4bkm6xsb8f-byte.github.io/wordguess-support/og.png">
   <meta name="theme-color" content="#1D2D3D">
@@ -237,7 +237,7 @@
       <span class="c">W</span><span class="p">O</span><span class="a">R</span><span class="e">D</span><span class="e">S</span>
     </div>
 
-    <p class="eyebrow" id="eyebrow">WordGuess</p>
+    <p class="eyebrow" id="eyebrow">LetterNook</p>
     <h1 id="headline">A friend challenged you</h1>
     <p class="friend" id="friend">Guess the five-letter word in six tries. Open this link in the app to play the exact same puzzle.</p>
 
@@ -250,11 +250,11 @@
         <p class="result" id="result"></p>
         <p class="answer" id="answer"></p>
         <button class="button outline" id="share" type="button">Share result</button>
-        <p class="cta">Get WordGuess free for streaks, Unlimited play, widgets and Game Center</p>
+        <p class="cta">Get LetterNook free for streaks, Unlimited play, widgets and Game Center</p>
       </div>
     </section>
 
-    <a class="button" id="store" href="https://apps.apple.com/app/id6810256865?ppid=97f06bd2-b688-46f7-8058-b9fe4f9bd3d2">Get WordGuess</a>
+    <a class="button" id="store" href="https://apps.apple.com/app/id6810256865?ppid=97f06bd2-b688-46f7-8058-b9fe4f9bd3d2">Get LetterNook</a>
     <a class="secondary" id="open" href="#">Already have the app? Open it</a>
     <a class="secondary" id="playToday" href="/wordguess-support/d/" hidden>Play today's daily puzzle in your browser</a>
 
@@ -365,7 +365,7 @@
       // (correct, present, absent) standing in for the emoji squares.
       var MARKS = { correct: "✓", present: "▲", absent: "–" };
       function shareText(number, guesses, answer, won, maxAttempts) {
-        var lines = ["WordGuess Daily #" + number + " " + (won ? guesses.length : "X") + "/" + maxAttempts, ""];
+        var lines = ["LetterNook Daily #" + number + " " + (won ? guesses.length : "X") + "/" + maxAttempts, ""];
         guesses.forEach(function (word) {
           lines.push(score(word, answer).map(function (s) { return MARKS[s]; }).join(""));
         });
@@ -412,7 +412,7 @@
       if (kind === "d" && /^\d{1,7}$/.test(value) && parseInt(value, 10) >= 1) {
         var linked = parseInt(value, 10);
         headline.textContent = "A friend challenged you to Daily #" + linked;
-        eyebrow.textContent = "WordGuess · Daily puzzle";
+        eyebrow.textContent = "LetterNook · Daily puzzle";
         scheme = "fhwordguess://d/" + linked;
         // One day of slack: the sender may be a time zone ahead.
         if (linked <= today + 1) {
@@ -423,17 +423,17 @@
         }
       } else if (kind === "u" && /^[0-9a-z]+$/i.test(value)) {
         headline.textContent = "A friend challenged you to a puzzle";
-        eyebrow.textContent = "WordGuess · Unlimited round";
+        eyebrow.textContent = "LetterNook · Unlimited round";
         scheme = "fhwordguess://u/" + value.toLowerCase();
         if (haveWords) playToday.hidden = false;
       } else {
-        headline.textContent = "Play WordGuess";
+        headline.textContent = "Play LetterNook";
         friend.textContent = "A free five-letter word game with a new daily puzzle, streaks, and Game Center leaderboards.";
         open.style.display = "none";
         if (haveWords) {
           playNumber = today;
           headline.textContent = "Daily #" + today;
-          eyebrow.textContent = "WordGuess · Daily puzzle";
+          eyebrow.textContent = "LetterNook · Daily puzzle";
           friend.textContent = "Guess the five-letter word in six tries. Everyone gets the same word today.";
         }
       }
@@ -460,7 +460,7 @@
         if (banner) banner.setAttribute("content", "app-id=6810256865, app-argument=" + here);
         var og = document.querySelector('meta[property="og:title"]');
         if (og) og.setAttribute("content", headline.textContent);
-        document.title = headline.textContent + " — WordGuess";
+        document.title = headline.textContent + " — LetterNook";
       }
 
       document.getElementById("store").href = storeURL;

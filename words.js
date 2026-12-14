@@ -1,4 +1,4 @@
-/* FH Word Guess word data for the puzzle-link landing page (404.html).
+/* LetterNook word data for the puzzle-link landing page (404.html).
    Generated from FHWordGuess/Resources/answers.txt and valid_guesses.txt,
    loaded the way WordListLoader does (split on newlines, trim, uppercase,
    drop empties). Each string is five-letter words run together.
